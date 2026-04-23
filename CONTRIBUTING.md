@@ -15,7 +15,7 @@ Without said minimal reproduction, we won't be able to investigate all [issues](
 
 You can open a new issue with this [issue form](https://github.com/makeplane/plane/issues/new).
 
-### Naming conventions for issues
+### Naming conventions for issue
 
 When opening a new issue, please use a clear and concise title that follows this format:
 
